@@ -51,7 +51,7 @@ const BudgetPlanPage = () => {
     <div className="budget-page">
       <header className="header">
 
-        <img src="/logo.png" alt="Tuora Logo" className="site-logo" />
+        <img src="logo.png" alt="Tuora Logo" className="site-logo" />
         <button className="dashboard-link" onClick={() => navigate('/dashboard')}>Dashboard</button>
         {/*<button className="login-btn gradient-bg" onClick={() => navigate('/login')}>Login</button>*/}
 
