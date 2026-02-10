@@ -20,16 +20,17 @@ Tuora is an AI-powered conversational tourism application designed to help users
 - **Chatbot & Recommendations:** External APIs integrated
 - **Styling & UI:** CSS / Your chosen UI libraries
 
+##Group Members
+
+- Ravindu Lakshitha
+- Ishini Shanika
+- Sanduni Hansamali
+- Sachini Tharindhya
+- Brightly Dunsford
+
 ## Installation & Running Locally
 
 1. Clone the repository:
 
 ```bash
 git clone https://github.com/your-username/tuora.git
-
-##Group Members
-Ravindu Lakshitha
-Ishini Shanika
-Sanduni Hansamli
-Sachini Tharindhya
-Brightly Dunsford
